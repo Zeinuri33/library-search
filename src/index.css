@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* 🔥 Aktifkan dark mode via class (wajib untuk toggle manual) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* 🌐 Font global: Inter */
+@layer base {
+    html {
+        font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont,
+            'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    }
+}
